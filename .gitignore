@@ -1,0 +1,4 @@
+.env
+keys.txt
+node_modules/
+doc/
